@@ -32,6 +32,10 @@ export const metadata: Metadata = {
   authors: [{ name: "Kebron Manyazwal" }],
   creator: "Kebron Manyazwal",
 
+  verification: {
+    google: "UO-PUCHKl0RLyNrLOJvr-AL02AQNEU7uook90J1ioq0",
+  },
+
   alternates: {
     canonical: "/",
   },
