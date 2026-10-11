@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eportfolio-iota-flax.vercel.app/sitemap.xml
